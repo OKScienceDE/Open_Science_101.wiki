@@ -10,4 +10,4 @@ At the upcoming Mozilla Science Lab Global Sprint 2016 -- an event with local an
 
 ## Roadmap
 
-Over the next days we will try to come up with a roadmap of things we want to tackle (and in which order), that might also help to show on what to focus during the sprint.
+Over time we will develop/extent a [roadmap](https://github.com/OKScienceDE/Open_Science_101/wiki/Roadmap) that provides a bit oversight of what the next goals will be.
