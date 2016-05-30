@@ -10,11 +10,11 @@ There are quite a number of approaches how this can be undertaken and a number o
 
 This compendium aims to include documentation of the [different facets of Open Science](https://github.com/aleimba/Facettes_of_Open_Science/blob/master/facettes_of_open_science.png) like Open Access, Open Data, Open Source, and Open Peer Review (see Facettes of Open Science). Our definition of Open Science is very broad - it also covers the opening of the humanities as well as Open Educational Resources and other related topics.
 
-**"Open Science 101" is the current working title and might be changed in the future dependent on the actual content.**
+_"Open Science 101" is the current working title and might be changed in the future dependent on the actual content._
 
 ## Current Status
 
-**Current Status: IN PREPARATION**
+_Current Status: IN PREPARATION_
 
 Currently we are [collecting ideas](https://github.com/OKScienceDE/Open_Science_101/issues) about the scope via the issue tracker and would invite everybody to contribute to the discussion and to share ideas.
 
