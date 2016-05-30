@@ -26,4 +26,4 @@ The content of this collection is licensed under a Creative Common Zero license 
 
 ## Contributing
 
-We're happy to invite you to contribute, [please have a look](https://github.com/OKScienceDE/Open_Science_101/wiki/Contributing) how and where!
+We're happy to invite you to contribute, [please have a look](https://github.com/OKScienceDE/Open_Science_101/blob/master/CONTRIBUTING.md) how and where!
